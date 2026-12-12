@@ -1,0 +1,36 @@
+Petualangan Gasing - belajar matematika lewat cerita dan game (versi 1.3, model CGI)
+
+CARA PAKAI
+1. Buka Petualangan-Gasing-CGI.html dengan browser (Chrome, Edge, Firefox, Safari). Tidak perlu internet.
+   Dunia 3D dan game Pasukan Angka memerlukan WebGL (ada di semua browser modern).
+2. Untuk dipasang di web sekolah/kampus: unggah satu file itu ke hosting, atau unggah isi folder "sumber".
+
+YANG BARU DI VERSI 1.3
+- Pasukan Angka kini punya dua tampilan yang bisa dipilih di menunya:
+  * Tampilan CGI : prajurit, tong, gerbang, dan raksasa bergaya CGI mengilap, dengan langit, awan, kota, dan air.
+  * Tampilan Blok: tampilan blok ala dunia kotak yang lama.
+  Pilihan tersimpan di browser. Bawaan: CGI. Di HP yang lambat, kualitas CGI turun otomatis agar tetap lancar.
+- Dunia blok, Semesta Blok 3D, Cerita, Latihan, Tantangan kilat, dan Dunia Saya tetap seperti sebelumnya.
+
+MODE
+- Cerita, Latihan, Tantangan kilat untuk 5 bab matematika.
+- Semesta Blok 3D: pulau melayang yang dijelajahi, 7 gerbang menuju misi.
+- Pasukan Angka: game aksi. Geser pasukan, tembak tong, pilih gerbang berisi jawaban benar, kalahkan raksasa.
+- Dunia Saya: membangun dengan blok hasil jawaban benar.
+
+ISI FOLDER "sumber" (versi terpisah, untuk diedit)
+- index.html  : kerangka halaman
+- style.css   : tampilan
+- math.js     : pembuat soal dan pengecek jawaban
+- blocks.js   : tekstur blok, adegan misi 2D, Dunia Saya
+- semesta.js  : dunia 3D dan Pasukan Angka (sudah dibundel bersama three.js, lisensi MIT)
+- app.js      : cerita, game, XP, lencana, penyimpanan progres
+- pasukan.png : gambar pasukan di menu Pasukan Angka
+
+KONTROL
+- HP: joystick/geser jari. Laptop: W A S D atau panah (dunia 3D), A D atau panah kiri-kanan (Pasukan Angka).
+
+CATATAN
+- Progres tersimpan di browser yang dipakai (localStorage).
+- Gaya blok dan CGI ini dibuat sendiri, tidak memakai nama, karakter, atau gambar dari game lain.
+- Terinspirasi metode Gasing dari Prof. Yohanes Surya. Aplikasi ini tidak resmi dan bukan produk beliau atau lembaganya.
